@@ -6,6 +6,7 @@ authors:
   - family-names: Kamovich
     given-names: Alexander
 version: "0.1"
+doi: 10.5281/zenodo.25794096
 license: MIT
 repository-code: "https://github.com/aim-do/recurloop-inference-audit"
 url: "https://github.com/aim-do/recurloop-inference-audit/blob/main/docs/recurloop.md"

@@ -4,6 +4,8 @@
 
 *Alexander Kamovich. December 2026.*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25794096.svg)](https://doi.org/10.5281/zenodo.25794096)
+
 [Recurloop-1.3B](https://arxiv.org/abs/2612.03907) looks like a small model: 1.3 billion weights, with a core of eight layers that runs eight times per token. Give it 8,192 tokens of context and its key–value cache is 10 GiB, eleven times the cache of Qwen3-1.7B at the same length.
 
 We cut that cache to 3 GiB without dropping a token, a loop or a pass. Then we timed an 8,064-token prompt and 128 decoding steps on an A100: 27.3 seconds, against 27.2 before.
@@ -151,5 +153,7 @@ Everything here was measured on public checkpoints without fine-tuning, on singl
 - **llama.cpp.** Counting how often a cache is read on a CPU turned up a slow path for batches of 2 to 63 tokens on x86. The fix is [pull request #35550](https://github.com/ggml-org/llama.cpp/pull/35550); its numbers are in the [appendix](appendix.md#a-by-product-small-batches-in-llamacpp).
 
 [Code and result files](../README.md) · [How to reproduce](../REPRODUCE.md) · Licence: MIT.
+
+*Archived at Zenodo. Version 0.1: [doi:10.5281/zenodo.25794097](https://doi.org/10.5281/zenodo.25794097). All versions: [doi:10.5281/zenodo.25794096](https://doi.org/10.5281/zenodo.25794096).*
 
 *Written with AI coding assistants (Claude, Codex, Gemini): they wrote most of the code, ran the experiments and drafted this text under the author's direction. The author is responsible for the claims.*

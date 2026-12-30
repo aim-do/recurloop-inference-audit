@@ -4,6 +4,8 @@ What it costs to run a looped language model, and what can be saved: a note with
 
 *Alexander Kamovich. December 2026.*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25794096.svg)](https://doi.org/10.5281/zenodo.25794096)
+
 ## [How much of its history does a looped model need?](docs/recurloop.md)
 
 Recurloop-1.3B keeps eight stored versions of every past token, and its key–value cache is 10 GiB at 8,192 tokens.
