@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "How much of its history does a looped model need? An audit of Recurloop inference"
+type: software
+authors:
+  - family-names: Kamovich
+    given-names: Alexander
+version: "0.1"
+license: MIT
+repository-code: "https://github.com/aim-do/recurloop-inference-audit"
+url: "https://github.com/aim-do/recurloop-inference-audit/blob/main/docs/recurloop.md"
+abstract: >-
+  Measurements of inference for the looped language model Recurloop. Keeping one stored version of
+  each token instead of eight cuts the key-value cache of Recurloop-1.3B from 10 GiB to 3 GiB at
+  8,192 tokens; the note measures what that costs, shows that the usual test of such a cut is the
+  most favourable one, and shows what does make decoding faster. The repository holds the note,
+  the CPU and GPU decoders, and the result file behind every number.
+keywords:
+  - looped transformers
+  - KV cache
+  - LLM inference
+  - Recurloop

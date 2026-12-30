@@ -1,0 +1,87 @@
+{
+  "script": "eval_planA_prime.py",
+  "model": "zgcagi/Recurloop-1.3B",
+  "suite": "l4_cudagraph_3anc",
+  "device": "NVIDIA L4",
+  "torch": "2.8.0+cu128",
+  "dtype": "bf16",
+  "far_backend": "aten_flash",
+  "corpus_tokens": 604779,
+  "cudagraph_step_L8192": {
+    "B1_L8192": {
+      "last": {
+        "decode_p50_ms": 91.954,
+        "decode_p95_ms": 92.522,
+        "tok_per_s": 10.87,
+        "saved_vs_last_pct": 0.0,
+        "kv_mb": 3072.0
+      },
+      "last_merge_4anc": {
+        "decode_p50_ms": 76.389,
+        "decode_p95_ms": 76.735,
+        "tok_per_s": 13.09,
+        "saved_vs_last_pct": 16.93,
+        "kv_mb": 3072.0
+      },
+      "last_merge_3anc_135": {
+        "decode_p50_ms": 71.873,
+        "decode_p95_ms": 72.232,
+        "tok_per_s": 13.91,
+        "saved_vs_last_pct": 21.84,
+        "kv_mb": 3072.0
+      },
+      "last_merge_3anc_035": {
+        "decode_p50_ms": 71.962,
+        "decode_p95_ms": 72.332,
+        "tok_per_s": 13.9,
+        "saved_vs_last_pct": 21.74,
+        "kv_mb": 3072.0
+      },
+      "last_merge_2anc_14": {
+        "decode_p50_ms": 67.726,
+        "decode_p95_ms": 68.149,
+        "tok_per_s": 14.77,
+        "saved_vs_last_pct": 26.35,
+        "kv_mb": 3072.0
+      }
+    },
+    "B2_L8192": {
+      "last": {
+        "decode_p50_ms": 134.844,
+        "decode_p95_ms": 135.497,
+        "tok_per_s": 14.83,
+        "saved_vs_last_pct": 0.0,
+        "kv_mb": 6144.0
+      },
+      "last_merge_4anc": {
+        "decode_p50_ms": 103.225,
+        "decode_p95_ms": 103.92,
+        "tok_per_s": 19.38,
+        "saved_vs_last_pct": 23.45,
+        "kv_mb": 6144.0
+      },
+      "last_merge_3anc_135": {
+        "decode_p50_ms": 94.598,
+        "decode_p95_ms": 95.368,
+        "tok_per_s": 21.14,
+        "saved_vs_last_pct": 29.85,
+        "kv_mb": 6144.0
+      },
+      "last_merge_3anc_035": {
+        "decode_p50_ms": 94.547,
+        "decode_p95_ms": 95.093,
+        "tok_per_s": 21.15,
+        "saved_vs_last_pct": 29.88,
+        "kv_mb": 6144.0
+      },
+      "last_merge_2anc_14": {
+        "decode_p50_ms": 86.159,
+        "decode_p95_ms": 86.985,
+        "tok_per_s": 23.21,
+        "saved_vs_last_pct": 36.1,
+        "kv_mb": 6144.0
+      }
+    }
+  },
+  "elapsed_sec": 52.59
+}

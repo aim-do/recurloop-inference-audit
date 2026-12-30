@@ -1,0 +1,461 @@
+{
+  "script": "exp2a_quality_and_relu2.py",
+  "part": "gsm8k_single",
+  "arm_filter": "last_pre6_dec8",
+  "model": "zgcagi/Recurloop-1.3B",
+  "device": "NVIDIA L4",
+  "torch": "2.8.0+cu128",
+  "far_backend": "aten_flash",
+  "hoist_max_abs_diff": 0.0,
+  "gsm8k": {
+    "n_questions": 48,
+    "max_new_tokens": 220,
+    "question_indices": [
+      0,
+      27,
+      54,
+      81,
+      108,
+      135,
+      162,
+      189,
+      216,
+      243,
+      270,
+      297,
+      324,
+      351,
+      378,
+      405,
+      432,
+      459,
+      486,
+      513,
+      540,
+      567,
+      594,
+      621,
+      648,
+      675,
+      702,
+      729,
+      756,
+      783,
+      810,
+      837,
+      864,
+      891,
+      918,
+      945,
+      972,
+      999,
+      1026,
+      1053,
+      1080,
+      1107,
+      1134,
+      1161,
+      1188,
+      1215,
+      1242,
+      1269
+    ],
+    "arms": {
+      "last_pre6_dec8": {
+        "correct": 35,
+        "n_questions": 48,
+        "acc_pct": 72.92,
+        "mean_gen_tokens": 99.8,
+        "mean_ms_per_q": 19448.5,
+        "tok_per_sec": 5.13,
+        "per_question": [
+          {
+            "idx": 0,
+            "gold": "18",
+            "pred": "18",
+            "ok": true,
+            "gen_tokens": 82,
+            "ms": 16099.8
+          },
+          {
+            "idx": 27,
+            "gold": "16",
+            "pred": "16",
+            "ok": true,
+            "gen_tokens": 84,
+            "ms": 16360.0
+          },
+          {
+            "idx": 54,
+            "gold": "40",
+            "pred": "40",
+            "ok": true,
+            "gen_tokens": 80,
+            "ms": 15701.2
+          },
+          {
+            "idx": 81,
+            "gold": "17",
+            "pred": "17",
+            "ok": true,
+            "gen_tokens": 111,
+            "ms": 22111.8
+          },
+          {
+            "idx": 108,
+            "gold": "50",
+            "pred": "50",
+            "ok": true,
+            "gen_tokens": 101,
+            "ms": 20144.2
+          },
+          {
+            "idx": 135,
+            "gold": "40",
+            "pred": "55",
+            "ok": false,
+            "gen_tokens": 49,
+            "ms": 9687.2
+          },
+          {
+            "idx": 162,
+            "gold": "92",
+            "pred": "24",
+            "ok": false,
+            "gen_tokens": 68,
+            "ms": 13457.9
+          },
+          {
+            "idx": 189,
+            "gold": "34",
+            "pred": "61",
+            "ok": false,
+            "gen_tokens": 102,
+            "ms": 19680.8
+          },
+          {
+            "idx": 216,
+            "gold": "220",
+            "pred": "220",
+            "ok": true,
+            "gen_tokens": 93,
+            "ms": 17913.8
+          },
+          {
+            "idx": 243,
+            "gold": "250",
+            "pred": "1450",
+            "ok": false,
+            "gen_tokens": 100,
+            "ms": 19598.1
+          },
+          {
+            "idx": 270,
+            "gold": "762",
+            "pred": "762",
+            "ok": true,
+            "gen_tokens": 75,
+            "ms": 14730.3
+          },
+          {
+            "idx": 297,
+            "gold": "55",
+            "pred": "55",
+            "ok": true,
+            "gen_tokens": 83,
+            "ms": 16443.7
+          },
+          {
+            "idx": 324,
+            "gold": "14",
+            "pred": "60",
+            "ok": false,
+            "gen_tokens": 93,
+            "ms": 19129.4
+          },
+          {
+            "idx": 351,
+            "gold": "10",
+            "pred": "10",
+            "ok": true,
+            "gen_tokens": 77,
+            "ms": 15036.8
+          },
+          {
+            "idx": 378,
+            "gold": "15",
+            "pred": "15",
+            "ok": true,
+            "gen_tokens": 67,
+            "ms": 13215.3
+          },
+          {
+            "idx": 405,
+            "gold": "50",
+            "pred": "50",
+            "ok": true,
+            "gen_tokens": 114,
+            "ms": 22178.8
+          },
+          {
+            "idx": 432,
+            "gold": "30",
+            "pred": "30",
+            "ok": true,
+            "gen_tokens": 71,
+            "ms": 13784.0
+          },
+          {
+            "idx": 459,
+            "gold": "2",
+            "pred": "2",
+            "ok": true,
+            "gen_tokens": 217,
+            "ms": 42441.1
+          },
+          {
+            "idx": 486,
+            "gold": "6",
+            "pred": "6",
+            "ok": true,
+            "gen_tokens": 53,
+            "ms": 10365.5
+          },
+          {
+            "idx": 513,
+            "gold": "300",
+            "pred": "300",
+            "ok": true,
+            "gen_tokens": 91,
+            "ms": 17841.1
+          },
+          {
+            "idx": 540,
+            "gold": "39",
+            "pred": "39",
+            "ok": true,
+            "gen_tokens": 114,
+            "ms": 22245.0
+          },
+          {
+            "idx": 567,
+            "gold": "9",
+            "pred": "9",
+            "ok": true,
+            "gen_tokens": 147,
+            "ms": 28580.0
+          },
+          {
+            "idx": 594,
+            "gold": "42",
+            "pred": "42",
+            "ok": true,
+            "gen_tokens": 87,
+            "ms": 16796.4
+          },
+          {
+            "idx": 621,
+            "gold": "3000",
+            "pred": "3000",
+            "ok": true,
+            "gen_tokens": 70,
+            "ms": 13673.7
+          },
+          {
+            "idx": 648,
+            "gold": "54",
+            "pred": "54",
+            "ok": true,
+            "gen_tokens": 70,
+            "ms": 13568.0
+          },
+          {
+            "idx": 675,
+            "gold": "33",
+            "pred": "25",
+            "ok": false,
+            "gen_tokens": 98,
+            "ms": 19516.8
+          },
+          {
+            "idx": 702,
+            "gold": "2800",
+            "pred": "2800",
+            "ok": true,
+            "gen_tokens": 145,
+            "ms": 28417.5
+          },
+          {
+            "idx": 729,
+            "gold": "1000",
+            "pred": "1000",
+            "ok": true,
+            "gen_tokens": 83,
+            "ms": 16585.6
+          },
+          {
+            "idx": 756,
+            "gold": "22",
+            "pred": "22",
+            "ok": true,
+            "gen_tokens": 68,
+            "ms": 13414.9
+          },
+          {
+            "idx": 783,
+            "gold": "4",
+            "pred": "4",
+            "ok": true,
+            "gen_tokens": 182,
+            "ms": 34780.2
+          },
+          {
+            "idx": 810,
+            "gold": "310",
+            "pred": "310",
+            "ok": true,
+            "gen_tokens": 126,
+            "ms": 24021.8
+          },
+          {
+            "idx": 837,
+            "gold": "120",
+            "pred": "220",
+            "ok": false,
+            "gen_tokens": 156,
+            "ms": 30046.7
+          },
+          {
+            "idx": 864,
+            "gold": "80",
+            "pred": "120",
+            "ok": false,
+            "gen_tokens": 98,
+            "ms": 18518.8
+          },
+          {
+            "idx": 891,
+            "gold": "55",
+            "pred": "2.2",
+            "ok": false,
+            "gen_tokens": 114,
+            "ms": 21984.3
+          },
+          {
+            "idx": 918,
+            "gold": "56",
+            "pred": "56",
+            "ok": true,
+            "gen_tokens": 83,
+            "ms": 15848.3
+          },
+          {
+            "idx": 945,
+            "gold": "17",
+            "pred": "17",
+            "ok": true,
+            "gen_tokens": 118,
+            "ms": 22752.9
+          },
+          {
+            "idx": 972,
+            "gold": "120",
+            "pred": "120",
+            "ok": true,
+            "gen_tokens": 126,
+            "ms": 24116.6
+          },
+          {
+            "idx": 999,
+            "gold": "25",
+            "pred": "33.33",
+            "ok": false,
+            "gen_tokens": 63,
+            "ms": 12234.6
+          },
+          {
+            "idx": 1026,
+            "gold": "43200",
+            "pred": "43200",
+            "ok": true,
+            "gen_tokens": 166,
+            "ms": 31938.7
+          },
+          {
+            "idx": 1053,
+            "gold": "55",
+            "pred": "55",
+            "ok": true,
+            "gen_tokens": 130,
+            "ms": 25090.0
+          },
+          {
+            "idx": 1080,
+            "gold": "72000",
+            "pred": "2400",
+            "ok": false,
+            "gen_tokens": 81,
+            "ms": 15729.5
+          },
+          {
+            "idx": 1107,
+            "gold": "360",
+            "pred": "360",
+            "ok": true,
+            "gen_tokens": 77,
+            "ms": 14747.2
+          },
+          {
+            "idx": 1134,
+            "gold": "7",
+            "pred": "7",
+            "ok": true,
+            "gen_tokens": 73,
+            "ms": 13948.5
+          },
+          {
+            "idx": 1161,
+            "gold": "170",
+            "pred": "110",
+            "ok": false,
+            "gen_tokens": 109,
+            "ms": 21130.1
+          },
+          {
+            "idx": 1188,
+            "gold": "24",
+            "pred": "14",
+            "ok": false,
+            "gen_tokens": 42,
+            "ms": 8450.4
+          },
+          {
+            "idx": 1215,
+            "gold": "36",
+            "pred": "36",
+            "ok": true,
+            "gen_tokens": 174,
+            "ms": 34246.2
+          },
+          {
+            "idx": 1242,
+            "gold": "20",
+            "pred": "20",
+            "ok": true,
+            "gen_tokens": 104,
+            "ms": 20134.9
+          },
+          {
+            "idx": 1269,
+            "gold": "54",
+            "pred": "54",
+            "ok": true,
+            "gen_tokens": 77,
+            "ms": 15089.6
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_sec": 972.22
+}

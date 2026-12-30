@@ -1,0 +1,158 @@
+{
+  "model": "zgcagi/Recurloop-1.3B",
+  "suite": "1.3b_freegen",
+  "device": "NVIDIA A100 80GB PCIe",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "dtype": "bf16",
+  "far_backend": "aten_flash",
+  "model_config": {
+    "hidden_size": 2048,
+    "stage_depth": 8,
+    "max_position_embeddings": 8192,
+    "core_iterations": 8,
+    "passes": 2
+  },
+  "preflight": {
+    "dtype": "bfloat16",
+    "far_backend": "aten_flash",
+    "err_ref_vs_parallel_max_logit": 0.5,
+    "err_ref_vs_parallel_mean_logit": 0.08101006597280502,
+    "kl_ref_vs_parallel": 0.002244834788143635,
+    "agree_ref_vs_parallel": 1.0,
+    "err_split_exact_vs_last_max_logit": 0.5,
+    "kl_split_exact_vs_last": 0.0019174700137227774,
+    "err_causal_prev": 0.0,
+    "err_causal_kv": 0.0,
+    "kv_slots_reference": 80,
+    "kv_slots_last": 24,
+    "kv_ratio_last": 0.3
+  },
+  "free_gen_T08": {
+    "prompt_len": 1024,
+    "gen_len": 256,
+    "n_prompts": 4,
+    "temperature": 0.8,
+    "arms": {
+      "reference": {
+        "mean_kl": 0.0029929555021226406,
+        "quarter_kl": [
+          0.0032092458568513393,
+          0.003282200312241912,
+          0.0026385674718767405,
+          0.0028418092988431454
+        ],
+        "top1_agree_on_own_traj": 0.962890625,
+        "fourgram_rep_mean": 0.0642292490118577
+      },
+      "last": {
+        "mean_kl": 0.005033828318119049,
+        "quarter_kl": [
+          0.00391857186332345,
+          0.005061566364020109,
+          0.006174919661134481,
+          0.004980255849659443
+        ],
+        "top1_agree_on_own_traj": 0.955078125,
+        "fourgram_rep_mean": 0.046442687747035555
+      },
+      "last_merge_4anc": {
+        "mean_kl": 0.0046246470883488655,
+        "quarter_kl": [
+          0.00483572855591774,
+          0.005134935956448317,
+          0.004352063871920109,
+          0.004175858572125435
+        ],
+        "top1_agree_on_own_traj": 0.9599609375,
+        "fourgram_rep_mean": 0.052371541501976315
+      },
+      "last_merge_2anc_14": {
+        "mean_kl": 0.013908983208239079,
+        "quarter_kl": [
+          0.008042623288929462,
+          0.009375851601362228,
+          0.018224243074655533,
+          0.019993215799331665
+        ],
+        "top1_agree_on_own_traj": 0.9609375,
+        "fourgram_rep_mean": 0.17193675889328064
+      },
+      "last_short_T4": {
+        "mean_kl": 0.008127187378704548,
+        "quarter_kl": [
+          0.007660615723580122,
+          0.009963187389075756,
+          0.006997998338192701,
+          0.007886946201324463
+        ],
+        "top1_agree_on_own_traj": 0.9638671875,
+        "fourgram_rep_mean": 0.21541501976284586
+      }
+    }
+  },
+  "free_gen_greedy": {
+    "prompt_len": 1024,
+    "gen_len": 256,
+    "n_prompts": 4,
+    "temperature": 0.0,
+    "arms": {
+      "reference": {
+        "mean_kl": 0.0012836507521569729,
+        "quarter_kl": [
+          0.002307550050318241,
+          0.0014157043769955635,
+          0.0010545344557613134,
+          0.0003568137180991471
+        ],
+        "top1_agree_on_own_traj": 0.994140625,
+        "fourgram_rep_mean": 0.6679841897233202
+      },
+      "last": {
+        "mean_kl": 0.00346569437533617,
+        "quarter_kl": [
+          0.004441708792001009,
+          0.0037613941822201014,
+          0.0025891370605677366,
+          0.003070537466555834
+        ],
+        "top1_agree_on_own_traj": 0.9853515625,
+        "fourgram_rep_mean": 0.6264822134387351
+      },
+      "last_merge_4anc": {
+        "mean_kl": 0.003168353345245123,
+        "quarter_kl": [
+          0.00572606548666954,
+          0.0025007682852447033,
+          0.003124859882518649,
+          0.0013217201922088861
+        ],
+        "top1_agree_on_own_traj": 0.9833984375,
+        "fourgram_rep_mean": 0.6442687747035574
+      },
+      "last_merge_2anc_14": {
+        "mean_kl": 0.004411687608808279,
+        "quarter_kl": [
+          0.005499490071088076,
+          0.004065878689289093,
+          0.006277852691709995,
+          0.0018035292159765959
+        ],
+        "top1_agree_on_own_traj": 0.9833984375,
+        "fourgram_rep_mean": 0.6393280632411067
+      },
+      "last_short_T4": {
+        "mean_kl": 0.0025834552943706512,
+        "quarter_kl": [
+          0.004281765315681696,
+          0.0025928309187293053,
+          0.0019454567227512598,
+          0.001513768220320344
+        ],
+        "top1_agree_on_own_traj": 0.98828125,
+        "fourgram_rep_mean": 0.7608695652173914
+      }
+    }
+  },
+  "elapsed_sec": 413.2
+}

@@ -1,0 +1,44 @@
+
+last: 16 sequences, last segment; KL(exact || arm)
+   tokens after position 1792    history written from 256    exact history up to 1792    difference, paired
+      1..64                       0.00442                     0.00243                +0.00199 +- 0.00096
+     65..128                      0.00452                     0.00250                +0.00201 +- 0.00202
+    129..192                      0.00628                     0.00450                +0.00178 +- 0.00199
+    193..255                      0.00761                     0.00531                +0.00229 +- 0.00246
+   all                           0.00570                     0.00368                +0.00202 +- 0.00146
+   difference in the first 64 tokens minus the rest: -0.00003 +- 0.00123
+   by position, history written from 256:  median 0.00133, 90th percentile 0.0099, 99th 0.0854, share above 0.1 0.78%, above 1.0 0.025%
+   by position, exact history up to 1792:  median 0.00091, 90th percentile 0.0069, 99th 0.0481, share above 0.1 0.20%, above 1.0 0.000%
+
+far4: 16 sequences, last segment; KL(exact || arm)
+   tokens after position 1792    history written from 256    exact history up to 1792    difference, paired
+      1..64                       0.00478                     0.00273                +0.00205 +- 0.00098
+     65..128                      0.00475                     0.00314                +0.00160 +- 0.00164
+    129..192                      0.00634                     0.00490                +0.00145 +- 0.00203
+    193..255                      0.00794                     0.00621                +0.00172 +- 0.00154
+   all                           0.00594                     0.00424                +0.00170 +- 0.00121
+   difference in the first 64 tokens minus the rest: +0.00046 +- 0.00126
+   by position, history written from 256:  median 0.00152, 90th percentile 0.0108, 99th 0.0832, share above 0.1 0.88%, above 1.0 0.000%
+   by position, exact history up to 1792:  median 0.00106, 90th percentile 0.0079, 99th 0.0508, share above 0.1 0.42%, above 1.0 0.000%
+
+far2: 16 sequences, last segment; KL(exact || arm)
+   tokens after position 1792    history written from 256    exact history up to 1792    difference, paired
+      1..64                       0.00618                     0.00412                +0.00206 +- 0.00118
+     65..128                      0.00621                     0.00380                +0.00241 +- 0.00207
+    129..192                      0.00962                     0.00763                +0.00198 +- 0.00234
+    193..255                      0.01005                     0.00818                +0.00187 +- 0.00181
+   all                           0.00801                     0.00592                +0.00208 +- 0.00139
+   difference in the first 64 tokens minus the rest: -0.00003 +- 0.00148
+   by position, history written from 256:  median 0.00224, 90th percentile 0.0146, 99th 0.1011, share above 0.1 1.05%, above 1.0 0.025%
+   by position, exact history up to 1792:  median 0.00159, 90th percentile 0.0110, 99th 0.0719, share above 0.1 0.56%, above 1.0 0.025%
+
+first_last: 16 sequences, last segment; KL(exact || arm)
+   tokens after position 1792    history written from 256    exact history up to 1792    difference, paired
+      1..64                       0.00377                     0.00201                +0.00176 +- 0.00090
+     65..128                      0.00414                     0.00206                +0.00208 +- 0.00203
+    129..192                      0.00528                     0.00349                +0.00179 +- 0.00201
+    193..255                      0.00644                     0.00517                +0.00128 +- 0.00170
+   all                           0.00490                     0.00317                +0.00173 +- 0.00143
+   difference in the first 64 tokens minus the rest: +0.00004 +- 0.00128
+   by position, history written from 256:  median 0.00115, 90th percentile 0.0080, 99th 0.0613, share above 0.1 0.56%, above 1.0 0.000%
+   by position, exact history up to 1792:  median 0.00078, 90th percentile 0.0057, 99th 0.0415, share above 0.1 0.10%, above 1.0 0.025%

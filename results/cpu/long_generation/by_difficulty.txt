@@ -1,0 +1,56 @@
+
+gen_last: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               33.0% /  55.0%                    0.00035                  0.00024          -0.00011 +- 0.00030           16
+   0.05..0.5             12.8% /  12.1%                    0.00767                  0.01499          +0.00732 +- 0.01046           13
+   0.5..2                24.9% /  17.1%                    0.00336                  0.00413          +0.00076 +- 0.00157           12
+   above 2               29.2% /  15.8%                    0.00354                  0.00544          +0.00190 +- 0.00151           12
+   all positions                                               0.00309                  0.00194          -0.00115 +- 0.00154           16
+
+gen_far4: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               34.9% /  60.5%                    0.00038                  0.00023          -0.00016 +- 0.00023           16
+   0.05..0.5             12.8% /   9.7%                    0.00510                  0.01844          +0.01334 +- 0.01646           13
+   0.5..2                24.2% /  16.0%                    0.01023                  0.05506          +0.04483 +- 0.06562           11
+   above 2               27.9% /  13.9%                    0.00471                  0.00347          -0.00125 +- 0.00377           9
+   all positions                                               0.00317                  0.00209          -0.00107 +- 0.00103           16
+
+gen_far2: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               25.3% /  57.0%                    0.00032                  0.00047          +0.00015 +- 0.00019           16
+   0.05..0.5             14.9% /  11.2%                    0.00277                  0.00604          +0.00327 +- 0.00223           12
+   0.5..2                28.0% /  16.5%                    0.00465                  0.01019          +0.00555 +- 0.00476           11
+   above 2               31.7% /  15.4%                    0.00425                  0.00880          +0.00455 +- 0.00278           10
+   all positions                                               0.00366                  0.00397          +0.00031 +- 0.00215           16
+
+gen_depth4: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               19.7% /  56.9%                    0.00163                  0.00130          -0.00034 +- 0.00068           16
+   0.05..0.5             15.3% /  12.4%                    0.01097                  0.02404          +0.01306 +- 0.01473           12
+   0.5..2                30.2% /  16.3%                    0.01776                  0.02869          +0.01093 +- 0.01079           11
+   above 2               34.7% /  14.4%                    0.02143                  0.02661          +0.00517 +- 0.00641           10
+   all positions                                               0.01616                  0.00981          -0.00635 +- 0.00399           16
+
+tf_last: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               12.9% /  16.1%                    0.00035                  0.00038          +0.00003 +- 0.00011           16
+   0.05..0.5             10.7% /  12.2%                    0.00441                  0.00531          +0.00089 +- 0.00147           16
+   0.5..2                22.2% /  21.8%                    0.00985                  0.00989          +0.00005 +- 0.00315           16
+   above 2               54.0% /  49.9%                    0.00828                  0.00635          -0.00193 +- 0.00277           16
+   all positions                                               0.00606                  0.00508          -0.00097 +- 0.00219           16
+
+tf_far4: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               12.9% /  16.1%                    0.00042                  0.00048          +0.00006 +- 0.00013           16
+   0.05..0.5             10.7% /  12.2%                    0.00445                  0.00560          +0.00115 +- 0.00143           16
+   0.5..2                22.2% /  21.8%                    0.00977                  0.01030          +0.00053 +- 0.00317           16
+   above 2               54.0% /  49.9%                    0.00837                  0.00687          -0.00150 +- 0.00244           16
+   all positions                                               0.00603                  0.00539          -0.00063 +- 0.00196           16
+
+tf_far2: 16 sequences; KL(exact || arm) by the exact model's NLL of the token
+   NLL of the token     share of positions early / late     KL early (segments 1-3)   KL late (5-7)    late minus early, paired      sequences
+   0..0.05               12.9% /  16.1%                    0.00073                  0.00069          -0.00004 +- 0.00032           16
+   0.05..0.5             10.7% /  12.2%                    0.00537                  0.00766          +0.00229 +- 0.00166           16
+   0.5..2                22.2% /  21.8%                    0.01112                  0.01249          +0.00137 +- 0.00392           16
+   above 2               54.0% /  49.9%                    0.00914                  0.00912          -0.00003 +- 0.00294           16
+   all positions                                               0.00687                  0.00704          +0.00018 +- 0.00204           16

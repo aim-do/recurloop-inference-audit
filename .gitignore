@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+work/
+recurloop/
+
+# local builds, downloads and outputs of the commands in the READMEs
+out/

@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+first_last tf seqs 16..23: 506s, 282 ms/step | KL(ref||arm) by segment 0.0031 0.0056 0.0061 0.0056 0.0033 0.0052 0.0068 | rep4 0.114 0.114 0.152 0.163 0.177 0.181 0.222 | exact NLL 2.89 3.04 2.65 2.62 2.55 2.56 2.59
+first_last tf seqs 24..31: 517s, 289 ms/step | KL(ref||arm) by segment 0.0047 0.0041 0.0044 0.0031 0.0037 0.0030 0.0030 | rep4 0.028 0.052 0.103 0.048 0.070 0.134 0.104 | exact NLL 3.33 3.29 3.05 3.21 3.06 2.73 3.11
+exit=0 21:08:08

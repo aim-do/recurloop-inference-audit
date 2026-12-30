@@ -1,0 +1,3 @@
+far:0,1,3,5:64:128 tf seqs 16..23: 139s, 542 ms/step | KL(ref||arm) by segment 0.0053 | rep4 0.222 | exact NLL 2.59
+far:0,1,3,5:64:128 tf seqs 24..31: 131s, 510 ms/step | KL(ref||arm) by segment 0.0032 | rep4 0.104 | exact NLL 3.11
+exit=0 16:45:27

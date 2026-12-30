@@ -1,0 +1,9 @@
+qwen: 1.72 billion parameters, prompt 256 tokens, 22 timed steps, 4 threads, FP32
+   step: median 161 ms, min 154, max 172  ->  6.21 tokens per second
+   prompt of 256 tokens: 3.5 s;  peak memory of the process 10.3 GiB
+ouro: 1.43 billion parameters, prompt 256 tokens, 22 timed steps, 4 threads, FP32
+   step: median 531 ms, min 515, max 630  ->  1.88 tokens per second
+   prompt of 256 tokens: 6.7 s;  peak memory of the process 8.7 GiB
+recurloop: 1.29 billion parameters, prompt 256 tokens, 23 timed steps, 4 threads, FP32
+   step: median 518 ms, min 497, max 812  ->  1.93 tokens per second
+   prompt of 256 tokens: 13.4 s;  peak memory of the process 6.8 GiB

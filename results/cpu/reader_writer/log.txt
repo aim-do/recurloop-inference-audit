@@ -1,0 +1,8 @@
+seqs 16..23 writer exact      history    57s | mean KL by reader: exact 0.00000, last 0.00458, first_last 0.00410 | 344s
+seqs 16..23 writer last       history   357s | mean KL by reader: exact 0.00524, last 0.00752, first_last 0.00649 | 920s
+seqs 16..23 writer first_last history   292s | mean KL by reader: exact 0.00352, last 0.00795, first_last 0.00682 | 1423s
+seqs 24..31 writer exact      history    56s | mean KL by reader: exact 0.00000, last 0.00278, first_last 0.00225 | 1742s
+seqs 24..31 writer last       history   312s | mean KL by reader: exact 0.00290, last 0.00388, first_last 0.00336 | 2274s
+seqs 24..31 writer first_last history   296s | mean KL by reader: exact 0.00141, last 0.00360, first_last 0.00298 | 2775s
+done 2775s
+exit=0 08:49:39

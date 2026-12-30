@@ -1,0 +1,62 @@
+{
+  "script": "exp2a_verify_growing_parity_v2.py",
+  "fix": "tok_prev = prompt_t[:, -1:].clone().contiguous() eliminates B=1 view aliasing into prompt_t[0, -1]",
+  "device": "NVIDIA L4",
+  "torch": "2.8.0+cu128",
+  "far_backend": "aten_flash",
+  "results": {
+    "B1_L8064+128": {
+      "eager_hoisted_last": {
+        "ttft_ms": 11094.74,
+        "decode_127steps_ms": 15665.85,
+        "step_mean_ms": 123.353,
+        "decode_tok_per_sec": 8.11,
+        "total_request_ms": 26760.59,
+        "peak_vram_mb": 6778.5
+      },
+      "eager_hoisted_3anc": {
+        "ttft_ms": 11128.6,
+        "decode_127steps_ms": 19957.94,
+        "step_mean_ms": 157.149,
+        "decode_tok_per_sec": 6.36,
+        "total_request_ms": 31086.53,
+        "peak_vram_mb": 6778.5
+      },
+      "cudagraph_growing_last": {
+        "ttft_ms": 11188.83,
+        "decode_127steps_ms": 11589.47,
+        "step_mean_ms": 91.256,
+        "decode_tok_per_sec": 10.96,
+        "total_request_ms": 22778.3,
+        "peak_vram_mb": 6795.3,
+        "prompt_unmutated": true,
+        "cudagraph_vs_nograph_triton_agree": "128/128",
+        "free_parity_vs_eager": "14/128",
+        "free_first_diff_step_vs_eager": 4,
+        "tf_33step_top1_agree": "32/33",
+        "tf_33step_prefill_max_diff": 0.0,
+        "tf_33step_mean_kl": 0.003472,
+        "tf_33step_max_kl": 0.007856,
+        "tf_33step_mean_logit_max_diff": 0.2822
+      },
+      "cudagraph_growing_3anc": {
+        "ttft_ms": 11244.9,
+        "decode_127steps_ms": 9045.43,
+        "step_mean_ms": 71.224,
+        "decode_tok_per_sec": 14.04,
+        "total_request_ms": 20290.33,
+        "peak_vram_mb": 6819.7,
+        "prompt_unmutated": true,
+        "cudagraph_vs_nograph_triton_agree": "128/128",
+        "free_parity_vs_eager": "10/128",
+        "free_first_diff_step_vs_eager": 4,
+        "tf_33step_top1_agree": "31/33",
+        "tf_33step_prefill_max_diff": 0.0,
+        "tf_33step_mean_kl": 0.004036,
+        "tf_33step_max_kl": 0.007804,
+        "tf_33step_mean_logit_max_diff": 0.31439
+      }
+    }
+  },
+  "elapsed_sec": 380.12
+}

@@ -1,0 +1,449 @@
+{
+  "script": "exp2a_verify_growing_parity.py",
+  "device": "NVIDIA L4",
+  "torch": "2.8.0+cu128",
+  "kernel_unit_tests": {
+    "B1": {
+      "kv_write_max_abs_err": 0.0,
+      "full_attn_vs_fp32_max_abs": 1.7e-05,
+      "sdpa_bf16_vs_fp32_max_abs": 2.2e-05,
+      "full_attn_vs_sdpa_bf16_max_abs": 3.1e-05,
+      "far_plus_edges_vs_fp32_max_abs": 1.7e-05,
+      "edges_only_vs_fp32_max_abs": 0.00012
+    },
+    "B4": {
+      "kv_write_max_abs_err": 0.0,
+      "full_attn_vs_fp32_max_abs": 2.8e-05,
+      "sdpa_bf16_vs_fp32_max_abs": 2.8e-05,
+      "full_attn_vs_sdpa_bf16_max_abs": 3.1e-05,
+      "far_plus_edges_vs_fp32_max_abs": 2.8e-05,
+      "edges_only_vs_fp32_max_abs": 0.000122
+    }
+  },
+  "rollout_B1_L8064+32": {
+    "last": {
+      "prefill_top2_eager": [
+        [
+          44.5,
+          42.5
+        ],
+        [
+          268,
+          2562
+        ]
+      ],
+      "prefill_top2_cg": [
+        [
+          51.5,
+          51.25
+        ],
+        [
+          776,
+          297
+        ]
+      ],
+      "free_eager_vs_triton_nograph": {
+        "mode": "last_nograph",
+        "exact_agree": "5/33",
+        "first_diff_step": 4,
+        "ref_first_10_toks": [
+          268,
+          9020,
+          405,
+          7891,
+          2813,
+          776,
+          663,
+          4507,
+          285,
+          268
+        ],
+        "tst_first_10_toks": [
+          268,
+          9020,
+          405,
+          7891,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412
+        ],
+        "step0_prefill_max_diff": 0.0,
+        "step1_decode_max_diff": 0.5,
+        "step1_decode_kl": 0.001477,
+        "mean_kl_all_steps": 8.606151,
+        "max_kl_all_steps": 18.56156,
+        "mean_logit_max_diff": 15.92424,
+        "first_5_margins": [
+          2.0,
+          0.25,
+          0.0,
+          0.5,
+          0.25
+        ],
+        "first_5_max_diffs": [
+          0.0,
+          0.5,
+          0.25,
+          0.3125,
+          0.25
+        ],
+        "first_5_kls": [
+          0.0,
+          0.001477,
+          0.002686,
+          0.004855,
+          0.007629
+        ]
+      },
+      "free_eager_vs_cudagraph": {
+        "mode": "last_cudagraph",
+        "exact_agree": "0/33",
+        "first_diff_step": 0,
+        "ref_first_10_toks": [
+          268,
+          9020,
+          405,
+          7891,
+          2813,
+          776,
+          663,
+          4507,
+          285,
+          268
+        ],
+        "tst_first_10_toks": [
+          776,
+          663,
+          4507,
+          285,
+          268,
+          1488,
+          556,
+          85,
+          2454,
+          20596
+        ],
+        "step0_prefill_max_diff": 21.0,
+        "step1_decode_max_diff": 19.875,
+        "step1_decode_kl": 5.389917,
+        "mean_kl_all_steps": 10.164747,
+        "max_kl_all_steps": 18.40579,
+        "mean_logit_max_diff": 18.7642,
+        "first_5_margins": [
+          2.0,
+          0.25,
+          0.0,
+          0.5,
+          0.25
+        ],
+        "first_5_max_diffs": [
+          21.0,
+          19.875,
+          20.5,
+          18.3125,
+          21.125
+        ],
+        "first_5_kls": [
+          5.810564,
+          5.389917,
+          6.719117,
+          13.442748,
+          7.301268
+        ]
+      },
+      "free_triton_nograph_vs_cudagraph": {
+        "mode": "last_nograph_vs_cg",
+        "exact_agree": "0/33",
+        "first_diff_step": 0,
+        "ref_first_10_toks": [
+          268,
+          9020,
+          405,
+          7891,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412
+        ],
+        "tst_first_10_toks": [
+          776,
+          663,
+          4507,
+          285,
+          268,
+          1488,
+          556,
+          85,
+          2454,
+          20596
+        ],
+        "step0_prefill_max_diff": 21.0,
+        "step1_decode_max_diff": 19.625,
+        "step1_decode_kl": 5.387816,
+        "mean_kl_all_steps": 11.186787,
+        "max_kl_all_steps": 20.625996,
+        "mean_logit_max_diff": 19.76515,
+        "first_5_margins": [
+          2.0,
+          0.25,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "first_5_max_diffs": [
+          21.0,
+          19.625,
+          20.5,
+          18.3125,
+          21.125
+        ],
+        "first_5_kls": [
+          5.810564,
+          5.387816,
+          6.782828,
+          13.629061,
+          7.325513
+        ]
+      },
+      "teacher_forced_eager_vs_cudagraph": {
+        "steps": 33,
+        "top1_agree": "27/33",
+        "mean_kl": 0.223381,
+        "max_kl": 5.362882,
+        "mean_logit_max_abs_diff": 1.66761,
+        "max_logit_max_abs_diff": 14.875,
+        "first_5_kls": [
+          5.362882,
+          1.368572,
+          0.275345,
+          0.116815,
+          0.05402
+        ],
+        "first_5_diffs": [
+          14.875,
+          8.375,
+          4.625,
+          3.625,
+          4.5
+        ]
+      }
+    },
+    "3anc": {
+      "prefill_top2_eager": [
+        [
+          44.5,
+          43.0
+        ],
+        [
+          268,
+          1089
+        ]
+      ],
+      "prefill_top2_cg": [
+        [
+          43.25,
+          40.25
+        ],
+        [
+          6880,
+          3767
+        ]
+      ],
+      "free_eager_vs_triton_nograph": {
+        "mode": "3anc_nograph",
+        "exact_agree": "33/33",
+        "first_diff_step": null,
+        "ref_first_10_toks": [
+          268,
+          3767,
+          18318,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412,
+          376
+        ],
+        "tst_first_10_toks": [
+          268,
+          3767,
+          18318,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412,
+          376
+        ],
+        "step0_prefill_max_diff": 0.0,
+        "step1_decode_max_diff": 0.25,
+        "step1_decode_kl": 0.007681,
+        "mean_kl_all_steps": 0.003164,
+        "max_kl_all_steps": 0.007795,
+        "mean_logit_max_diff": 0.34186,
+        "first_5_margins": [
+          1.5,
+          1.0,
+          0.5,
+          0.25,
+          0.5
+        ],
+        "first_5_max_diffs": [
+          0.0,
+          0.25,
+          0.375,
+          0.375,
+          0.25
+        ],
+        "first_5_kls": [
+          0.0,
+          0.007681,
+          0.005899,
+          0.002106,
+          0.006581
+        ]
+      },
+      "free_eager_vs_cudagraph": {
+        "mode": "3anc_cudagraph",
+        "exact_agree": "0/33",
+        "first_diff_step": 0,
+        "ref_first_10_toks": [
+          268,
+          3767,
+          18318,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412,
+          376
+        ],
+        "tst_first_10_toks": [
+          6880,
+          285,
+          268,
+          3767,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412
+        ],
+        "step0_prefill_max_diff": 13.0,
+        "step1_decode_max_diff": 14.875,
+        "step1_decode_kl": 8.950384,
+        "mean_kl_all_steps": 9.818951,
+        "max_kl_all_steps": 20.609583,
+        "mean_logit_max_diff": 17.33333,
+        "first_5_margins": [
+          1.5,
+          1.0,
+          0.5,
+          0.25,
+          0.5
+        ],
+        "first_5_max_diffs": [
+          13.0,
+          14.875,
+          18.75,
+          16.875,
+          16.25
+        ],
+        "first_5_kls": [
+          6.649768,
+          8.950384,
+          8.62191,
+          11.34083,
+          8.082803
+        ]
+      },
+      "free_triton_nograph_vs_cudagraph": {
+        "mode": "3anc_nograph_vs_cg",
+        "exact_agree": "0/33",
+        "first_diff_step": 0,
+        "ref_first_10_toks": [
+          268,
+          3767,
+          18318,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412,
+          376
+        ],
+        "tst_first_10_toks": [
+          6880,
+          285,
+          268,
+          3767,
+          2042,
+          3820,
+          366,
+          7332,
+          663,
+          8412
+        ],
+        "step0_prefill_max_diff": 13.0,
+        "step1_decode_max_diff": 14.875,
+        "step1_decode_kl": 8.946523,
+        "mean_kl_all_steps": 9.848079,
+        "max_kl_all_steps": 20.937725,
+        "mean_logit_max_diff": 17.29356,
+        "first_5_margins": [
+          1.5,
+          1.25,
+          0.5,
+          0.25,
+          0.5
+        ],
+        "first_5_max_diffs": [
+          13.0,
+          14.875,
+          18.625,
+          16.875,
+          16.125
+        ],
+        "first_5_kls": [
+          6.649768,
+          8.946523,
+          8.723916,
+          11.329831,
+          8.127753
+        ]
+      },
+      "teacher_forced_eager_vs_cudagraph": {
+        "steps": 33,
+        "top1_agree": "30/33",
+        "mean_kl": 0.270177,
+        "max_kl": 5.290057,
+        "mean_logit_max_abs_diff": 1.51799,
+        "max_logit_max_abs_diff": 12.625,
+        "first_5_kls": [
+          5.290057,
+          0.626387,
+          2.835559,
+          0.035213,
+          0.003058
+        ],
+        "first_5_diffs": [
+          12.625,
+          7.375,
+          9.25,
+          3.0,
+          0.5
+        ]
+      }
+    }
+  }
+}

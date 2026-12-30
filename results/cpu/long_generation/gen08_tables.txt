@@ -1,0 +1,46 @@
+free generation gen0.8, prompt 256, 16 sequences, 7 segments of 256 generated tokens
+
+KL(exact || arm) on the arm's own text
+   arm            seg 1     seg 2     seg 3     seg 4     seg 5     seg 6     seg 7       all            last minus first     minus reference arm (all segments)
+   reference       -0.0000    0.0000   -0.0000    0.0000   -0.0000   -0.0000    0.0000   -0.0000 +- 0.0000   +0.0000 +- 0.0000
+   last             0.0044    0.0028    0.0021    0.0021    0.0023    0.0016    0.0019    0.0025 +- 0.0011   -0.0025 +- 0.0027     +0.0025 +- 0.0011
+   far4             0.0031    0.0041    0.0023    0.0020    0.0026    0.0018    0.0019    0.0025 +- 0.0014   -0.0012 +- 0.0011     +0.0025 +- 0.0014
+   far2             0.0030    0.0036    0.0044    0.0051    0.0038    0.0040    0.0041    0.0040 +- 0.0012   +0.0011 +- 0.0022     +0.0040 +- 0.0012
+   depth4           0.0175    0.0151    0.0158    0.0143    0.0109    0.0100    0.0086    0.0132 +- 0.0019   -0.0089 +- 0.0044     +0.0132 +- 0.0019
+
+share of generated tokens that close a 4-gram seen before, %
+   arm            seg 1     seg 2     seg 3     seg 4     seg 5     seg 6     seg 7       all            last minus first     minus reference arm (all segments)
+   reference          20.2      32.4      34.1      50.0      55.8      58.6      60.8      44.6 +- 13.4   +40.6 +- 16.6
+   last               18.9      37.8      44.8      47.7      50.6      55.9      65.9      45.9 +- 15.7   +47.0 +- 19.4     +1.4 +- 15.2
+   far4               20.0      43.2      48.7      45.0      57.3      62.6      66.8      49.1 +- 16.1   +46.8 +- 16.6     +4.5 +- 18.1
+   far2               18.7      26.1      39.6      46.3      52.8      62.5      61.7      44.0 +- 13.7   +43.1 +- 16.8     -0.6 +- 13.0
+   depth4             15.1      21.4      34.4      43.5      53.5      57.3      70.1      42.2 +- 12.5   +55.0 +- 15.7     -2.4 +- 17.6
+
+NLL of the generated tokens under the exact model, nats
+   arm            seg 1     seg 2     seg 3     seg 4     seg 5     seg 6     seg 7       all            last minus first     minus reference arm (all segments)
+   reference         1.819     1.471     1.281     0.933     0.799     0.730     0.741     1.110 +- 0.283   -1.078 +- 0.281
+   last              1.955     1.396     1.131     1.049     0.943     0.897     0.665     1.148 +- 0.329   -1.289 +- 0.426     +0.037 +- 0.325
+   far4              1.941     1.257     1.137     1.162     0.868     0.704     0.628     1.100 +- 0.341   -1.313 +- 0.350     -0.011 +- 0.370
+   far2              1.914     1.682     1.285     1.111     0.956     0.732     0.754     1.205 +- 0.298   -1.160 +- 0.378     +0.094 +- 0.294
+   depth4            2.129     1.811     1.479     1.200     0.920     0.817     0.592     1.278 +- 0.277   -1.537 +- 0.372     +0.168 +- 0.367
+
+entropy of the exact model on the arm's text, nats
+   arm            seg 1     seg 2     seg 3     seg 4     seg 5     seg 6     seg 7       all            last minus first     minus reference arm (all segments)
+   reference         2.572     2.026     1.818     1.321     1.125     1.061     1.051     1.568 +- 0.391   -1.521 +- 0.415
+   last              2.724     1.957     1.610     1.458     1.318     1.276     0.989     1.619 +- 0.434   -1.734 +- 0.591     +0.051 +- 0.415
+   far4              2.702     1.811     1.618     1.655     1.234     1.017     0.869     1.558 +- 0.488   -1.833 +- 0.483     -0.010 +- 0.524
+   far2              2.673     2.357     1.857     1.558     1.331     1.024     1.078     1.697 +- 0.397   -1.596 +- 0.519     +0.129 +- 0.412
+   depth4            2.844     2.468     2.039     1.718     1.272     1.161     0.857     1.766 +- 0.356   -1.987 +- 0.483     +0.198 +- 0.503
+
+agreement with the reference arm's tokens (same sampling noise)
+   last         tokens before the first difference: median 47, range 1..208;  same token at the same position 10.8%
+   far4         tokens before the first difference: median 38, range 3..152;  same token at the same position 10.3%
+   far2         tokens before the first difference: median 26, range 3..120;  same token at the same position 4.1%
+   depth4       tokens before the first difference: median 13, range 4..58;  same token at the same position 2.8%
+
+sequences that end in a loop: share of the last 256 tokens that repeat the token 1..64 positions back (best period)
+   reference    mean  39.0%   sequences above 50%: 5 of 16   largest 100%
+   last         mean  43.7%   sequences above 50%: 6 of 16   largest 100%
+   far4         mean  46.6%   sequences above 50%: 7 of 16   largest 100%
+   far2         mean  41.8%   sequences above 50%: 5 of 16   largest 100%
+   depth4       mean  52.2%   sequences above 50%: 7 of 16   largest 100%

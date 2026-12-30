@@ -1,0 +1,52 @@
+{
+ "model": "recurloop-1.3B",
+ "documents": 6,
+ "first_document": 32,
+ "n_prefill": 384,
+ "n_decode": 256,
+ "hidden": 2048,
+ "precision": "fp32",
+ "reference_logprobs": "fp32",
+ "seconds": 1153.2500519752502,
+ "summary": {
+  "last/own/all": {
+   "kv_sets_per_token": 48,
+   "kv_kib_per_token_bf16": 384.0,
+   "predictions": 1530,
+   "loss": 2.413991928100586,
+   "ref_loss": 2.4104151725769043,
+   "dloss": 0.0035766339860856533,
+   "dloss_se_over_documents": 0.0019972631707787514,
+   "kl": 0.002890231553465128,
+   "kl_min": -2.235675680140048e-07,
+   "top1_agree": 0.9849672913551331,
+   "seconds": 499.86415696144104
+  },
+  "rolling/last": {
+   "kv_sets_per_token": 24,
+   "kv_kib_per_token_bf16": 192.0,
+   "predictions": 1530,
+   "loss": 2.4166293144226074,
+   "ref_loss": 2.4104151725769043,
+   "dloss": 0.006214169319719076,
+   "dloss_se_over_documents": 0.0050191730260849,
+   "kl": 0.012679730542004108,
+   "kl_min": 1.2586319542151614e-07,
+   "top1_agree": 0.9464052319526672,
+   "seconds": 318.593802690506
+  },
+  "rolling": {
+   "kv_sets_per_token": 80,
+   "kv_kib_per_token_bf16": 640.0,
+   "predictions": 1530,
+   "loss": 2.4155845642089844,
+   "ref_loss": 2.4104151725769043,
+   "dloss": 0.005169516894966364,
+   "dloss_se_over_documents": 0.00486286636441946,
+   "kl": 0.011727549135684967,
+   "kl_min": 5.1722736316150986e-08,
+   "top1_agree": 0.9516339898109436,
+   "seconds": 332.16371631622314
+  }
+ }
+}

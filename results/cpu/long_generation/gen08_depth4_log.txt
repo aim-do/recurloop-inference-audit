@@ -1,0 +1,4 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+depth4 gen0.8 seqs 16..23: 243s, 135 ms/step | KL(ref||arm) by segment 0.0186 0.0153 0.0164 0.0139 0.0090 0.0101 0.0081 | rep4 0.197 0.288 0.353 0.503 0.618 0.562 0.674 | exact NLL 1.96 1.67 1.52 1.01 0.70 0.83 0.61
+depth4 gen0.8 seqs 24..31: 241s, 135 ms/step | KL(ref||arm) by segment 0.0165 0.0150 0.0153 0.0147 0.0127 0.0098 0.0091 | rep4 0.105 0.141 0.335 0.368 0.453 0.583 0.727 | exact NLL 2.30 1.95 1.44 1.39 1.14 0.81 0.58
+exit=0 19:40:43

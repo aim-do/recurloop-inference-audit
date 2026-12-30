@@ -1,0 +1,11 @@
+torch==2.8.0
+triton>=3.3.0
+transformers>=4.48.0,<5.0.0
+tokenizers>=0.20.0
+huggingface_hub>=0.26.0
+datasets>=3.0.0
+pyarrow>=17.0.0
+safetensors>=0.4.5
+accelerate>=1.0.0
+# launchers only: modal>=1.0
+# exp2a_ouro_spec.py needs a separate environment with transformers==4.54.1 and tokenizers>=0.20.0,<0.22.0

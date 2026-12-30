@@ -1,0 +1,3 @@
+last tf seqs 16..23: 174s, 679 ms/step | KL(ref||arm) by segment 0.0046 | rep4 0.222 | exact NLL 2.59
+last tf seqs 24..31: 145s, 567 ms/step | KL(ref||arm) by segment 0.0028 | rep4 0.104 | exact NLL 3.11
+exit=0 16:38:36

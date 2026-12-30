@@ -1,0 +1,7 @@
+windows: 16 x 1024, stride 20018, corpus 322322 tokens; exact NLL on CPU 2.7229, reference arm on GPU 2.7229
+arm                          KL CPU     KL GPU        dNLL CPU    dNLL GPU       top-1 = exact, CPU / GPU
+last                       0.002609   0.002604     -0.002865   -0.002869      97.07% / 97.07%
+last_merge_4anc            0.002871   0.002866     -0.002396   -0.002399      96.78% / 96.78%
+last_merge_2anc_14         0.004159   0.004153     -0.002704   -0.002708      96.34% / 96.34%
+last_merge_2anc_03         0.005803   0.005798     -0.000105   -0.000110      96.19% / 96.19%
+last_merge_2anc_14_w64     0.006463   0.006458     -0.002340   -0.002343      95.36% / 95.36%

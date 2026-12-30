@@ -1,0 +1,39 @@
+{
+ "model": "recurloop-1.3B",
+ "documents": 2,
+ "first_document": 32,
+ "n_prefill": 384,
+ "n_decode": 256,
+ "hidden": 2048,
+ "precision": "fp32",
+ "reference_logprobs": "fp32",
+ "seconds": 512.0659613609314,
+ "summary": {
+  "per_iter/own/all": {
+   "kv_sets_per_token": 160,
+   "kv_kib_per_token_bf16": 1280.0,
+   "predictions": 510,
+   "loss": 2.607703924179077,
+   "ref_loss": 2.6077044010162354,
+   "dloss": -3.9321901112998603e-07,
+   "dloss_se_over_documents": 2.0604133510460088e-08,
+   "kl": -3.7888647774764195e-09,
+   "kl_min": -3.8604815699727624e-07,
+   "top1_agree": 1.0,
+   "seconds": 278.9331843852997
+  },
+  "last/own/all": {
+   "kv_sets_per_token": 48,
+   "kv_kib_per_token_bf16": 384.0,
+   "predictions": 510,
+   "loss": 2.6098504066467285,
+   "ref_loss": 2.6077044010162354,
+   "dloss": 0.0021460060961544514,
+   "dloss_se_over_documents": 0.004461193457245827,
+   "kl": 0.0017604063032194972,
+   "kl_min": 8.525694283889607e-08,
+   "top1_agree": 0.970588207244873,
+   "seconds": 231.47063326835632
+  }
+ }
+}

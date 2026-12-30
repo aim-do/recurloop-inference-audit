@@ -1,0 +1,7 @@
+# six documents from row 32, 384-token prompt, 256 decoded tokens, reference log-probabilities in FP32
+last/own/all       sets/token  48  loss 2.4140  ref 2.4104  dloss +0.0036 (0.0020)  KL 0.002890 (min -2.2e-07)  top-1 agreement 0.9850  500s
+rolling/last       sets/token  24  loss 2.4166  ref 2.4104  dloss +0.0062 (0.0050)  KL 0.012680 (min +1.3e-07)  top-1 agreement 0.9464  319s
+rolling            sets/token  80  loss 2.4156  ref 2.4104  dloss +0.0052 (0.0049)  KL 0.011728 (min +5.2e-08)  top-1 agreement 0.9516  332s
+# floor of the measurement: the first two of those documents, the full cache decoded token by token
+per_iter/own/all   sets/token 160  loss 2.6077  ref 2.6077  dloss -0.0000 (0.0000)  KL -0.000000 (min -3.9e-07)  top-1 agreement 1.0000  279s
+last/own/all       sets/token  48  loss 2.6099  ref 2.6077  dloss +0.0021 (0.0045)  KL 0.001760 (min +8.5e-08)  top-1 agreement 0.9706  231s
